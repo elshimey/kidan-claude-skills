@@ -414,3 +414,17 @@ B No. | C Supplier TIN | D Supplier Name | E Invoice Date | F Invoice Number | G
 - **الإشارة:** سند جديد مكتوب عليه شهر سبق تغطيته في سند مجمع سابق لنفس الجهة (مثل رسوم توظيف عدة أشهر).
 - **المعالجة المجرّبة:** لا يُرحَّل؛ يُعلَّق ويُدرج في خطاب الملاحظات بسؤال: خطأ في بيان الشهر (يُرحَّل مصروف الشهر الصحيح) أم دفع مكرر (ذمة مدينة على الجهة حتى الاسترداد أو الخصم).
 - **الأسئلة:** أي الاحتمالين؟ ومن يتابع الاسترداد إن كان مكررًا؟
+
+## Reference library: «ملخص المعايير» (added 1 Jan 2027 at Ahmed's request)
+Ahmed's Drive folder «ملخص المعايير» — consult before teaching or answering a standards question; background references, not binding Saudi nonprofit regulation — verify current Saudi rule (SOCPA/NCNP) before teaching; files mostly 2019 or older (IAS 1 presentation superseded by IFRS 18 from 1 Jan 2027).
+1. المحاسبة في الجمعيات الخيرية والأندية الأهلية والهيئات غير الهادفة للربح — علاء رياض (Egypt 2011, 84pp): donation/restriction logic, statement models — models not to be used as-is in Saudi closing. Most useful.
+2. IFRS ملخص — الراسي/صندوق/شربجي (2019, 35pp): quick IFRS map, DipIFR study.
+3. IAS ملخص — جمعية المحاسبين القانونيين في سورية (May 2019, 61pp): IAS summaries; IAS 20 grants closest to association work. Superseded: IAS 11/18→IFRS 15, IAS 17→IFRS 16, IAS 39→IFRS 9, IAS 1→IFRS 18 from 2027.
+4. كتاب خبير المعايير — Anwar Al Hamdi: PASSWORD-LOCKED, nothing read; needs Ahmed password/unlocked copy.
+5. حلول كتاب معايير البلاغ كاملة (76pp): exam drill only.
+6. مشروع مفاهيم ومعايير المحاسبة في القطاع العام — Saudi MoF (867pp): accrual/grants logic with government bodies, not association rules.
+7. دراسة عن حوكمة الأوقاف — Kuwait Awqaf (2018, 136pp): waqf governance, separating principal from return.
+8. أدلة معرفية إخاء 2020 (Saudi third sector): financial-resource development, measurement/evaluation — managerial not accounting.
+9. Managerial Accounting 2nd ed — Davis & Davis, Wiley 2014, 780pp: budgets/variance/ABC, kadan-budget and CMA.
+10. Arab Dev Report 2019 (210pp): background only.
+Governing rule: SOCPA nonprofit standards + unified chart of accounts + NCNP regulations decide; these files are understanding/background only. Full analysed index: REFERENCE-INDEX.md beside this skill.
